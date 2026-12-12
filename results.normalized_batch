@@ -1,0 +1,9 @@
+Command 'docker-compose' not found, but can be installed with:
+snap install docker          # version 29.10.0, or
+snap install docker          # version 29.8.0
+apt  install docker-compose  # version 1.29.2-6
+See 'snap info <snapname>' for additional versions.
+
+real	0m0.194s
+user	0m0.164s
+sys	0m0.046s
